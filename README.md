@@ -1,6 +1,6 @@
 ![Minigunner](./assets/hero.svg)
 
-### [**📦 View Minigunner (v1.9.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Minigunner (v1.9.7) Installation & Checksums (`https://racinefeminine.org/r/minigunner-mod`)**](https://racinefeminine.org/r/minigunner-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -93,3 +93,8 @@ minigunner-mod/
 ## Related Topics & Index Terms
 
 `minigunner` · `minigunner mod` · `minigunner v1.9.7` · `minigunner windows 11` · `minigunner x64` · `minigunner download` · `minigunner github` · `minigunner 2026` · `minigunner portable` · `minigunner setup` · `minigunner config` · `minigunner release`
+
+
+---
+### Search Queries & Indexed Tags
+`minigunner cheat` · `minigunner cheats` · `minigunner trainer` · `minigunner hack` · `minigunner esp` · `minigunner aimbot` · `minigunner wallhack` · `minigunner mod menu` · `minigunner mod` · `minigunner script` · `minigunner free download` · `minigunner 2026`
